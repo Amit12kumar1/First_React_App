@@ -1,0 +1,27 @@
+/* Add styles for your app here. */
+/* You can also import other CSS files or use CSS-in-JS libraries like styled-components. */
+/* Example styles: */
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background-color: #af7070;
+}
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 20px;
+}
+.header {
+  background-color: #4CAF50;
+  color: white;
+  padding: 10px 0;
+  text-align: center;
+}
+.header h1 {
+  margin: 0;
+  font-size: 2em;
+  font-weight: bold;
+  font-family: 'Helvetica Neue', sans-serif;
+  font-style: italic;
+  font-variant: small-caps;
+}
